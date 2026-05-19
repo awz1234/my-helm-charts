@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  hello-world:
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2026-05-19T10:54:57.017216-07:00"
+    description: A simple hello world helm chart
+    digest: e4561af2664068da1649ead168ef6e8b2c2fdb61f3f7281a520c04512b73ccc2
+    name: hello-world
+    type: application
+    urls:
+    - hello-world-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-05-19T10:54:57.01615-07:00"
